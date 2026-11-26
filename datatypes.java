@@ -30,9 +30,9 @@ public class datatypes {
         char g=sc.next().charAt(0);
         System.out.println(g);
 
-        System.out.println("Enter a boolean \t");
+       /*  System.out.println("Enter a boolean \t");
         boolean h=sc.nextBoolean();
-        System.out.println(h);
+        System.out.println(h);*/
 
         System.out.println("Enter a string \t");
         String i=sc.next();
